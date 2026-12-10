@@ -105,16 +105,17 @@ body {
     gap: 8px;
 }
 
-.item .achete
-{
-    text-decoration: line-through
-}
-
 .item h2 {
     font-size: 17px;
     color: var(--accent)
 }
 
+.item a.achete,
+.item a.achete h2,
+.item a.achete p {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
 
 .item>a>div {
     display: flex;
