@@ -105,6 +105,11 @@ body {
     gap: 8px;
 }
 
+.item > .achete
+{
+    text-decoration: line-through
+}
+
 .item h2 {
     font-size: 17px;
     color: var(--accent)
