@@ -83,31 +83,57 @@ body {
 }
 
 
+
 .item {
-    background: rgba(255, 255, 255, .06);
+    position: relative;
+    background:
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.70)
+        ),
+        var(--bg-image, none);
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
     padding: 20px 12px;
     border-radius: 10px;
     display: flex;
     flex-direction: column;
     gap: 8px;
+
+    overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .item:hover {
-    background: rgba(255, 255, 255, .12)
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
 }
-
 
 .item a {
     color: var(--text);
     text-decoration: none;
     display: flex;
     flex-direction: column;
-    gap: 8px;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 100px;
+    width: 100%;
 }
 
 .item h2 {
     font-size: 17px;
-    color: var(--accent)
+    color: var(--accent);
+    text-shadow: 1px 1px 3px black;
+}
+
+.item a > div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-shadow: 1px 1px 3px black;
 }
 
 .item a.achete,
@@ -116,6 +142,7 @@ body {
     text-decoration: line-through;
     opacity: 0.7;
 }
+
 
 .item>a>div {
     display: flex;
